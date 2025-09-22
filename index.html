@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel = "stylesheet" href = "style.css">
+    <script src="https://kit.fontawesome.com/74d68c2cbc.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id = "header">
+    <div class = "container">
+        <nav>
+            <img src = "img/logo.png" class = "logo">
+            <ul>
+                <li><a href = "#header">Home</a></li>
+                <li><a href = "#about">About</a></li>
+                <li><a href = "#services">Services</a></li>
+                <li><a href = "#portfolio">Portfolio</a></li>
+                <li><a href = "#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+        <div class = "header-text">
+            <p>Aspiring Computer Science Student at University of Toronto</p>
+            <h1>Hi, I'm <Span>Brad</Span> <br>Hu From Canada</h1>
+        </div>
+    </div>
+</div>
+
+<!-- About -->
+<div id = "about">
+    <div class = "container">
+        <div class = "row">
+            <div class = "about-col-1">
+                <img src = "img/selfie.jpg" width = "400" height ="450">
+            </div>
+
+            <div class = "about-col-2">
+                <h1 class = "sub-title"> About Me</h1>
+                <p>I'm a second year student at the University of Toronto studying Computer 
+                    Science. Some of my hobbies includes playimg badminton, pickleball, gymming, and 
+                    finding food spots in town. 
+                </p>
+
+                <div class = "tab-titles">
+                    <p class = "tab-links active-link" onclick = "opentab('skills')">Skills</p>
+                    <p class = "tab-links" onclick = "opentab('experience')">Experience</p>
+                    <p class = "tab-links" onclick = "opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id = "skills">
+                    <ul>
+                        <li><span>UI?UX</span><br>Designing Web Interfaces</li>
+                        <li><span>Web Development</span><br>Web app Development</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id = "experience">
+                    <ul>
+                        <li><span>UI?UX</span><br>Designing Web Interfaces</li>
+                        <li><span>Web Development</span><br>Web app Development</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id = "education">
+                    <ul>
+                        <li><span>2024</span><br>BA From University of Toronto</li>
+                        <li><span>Web Development</span><br>Web app Development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- about -->
+
+
+<!-- Services -->
+ <div id = "services">
+    <div class = "container">
+        <h1 class = "sub-title">My Services</h1>
+        <div class = "services-list">
+            <div>
+                <i class="fa-solid fa-code-branch"></i>
+                <h2>Web Design</h2>
+                <p>Using HTML, CSS, and Javascript to design Websites</p>
+                <a href="#">Learn More</a>
+            </div>
+            
+            <div>
+                <i class="fa-solid fa-circle-user"></i>
+                <h2>UI/UX Design</h2>
+                <p>Using HTML, CSS, and Javascript to engage positive interaction between user with products </p>
+                <a href="#">Learn More</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- portfolio -->
+<div id = "portfolio">
+    <div class="container">
+        <h1 class = "sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src= "img/ml.png" width = "600" height = "450">
+                <div class = "layer">
+                    <h3>Mobile Legends Website</h3>
+                    <p>This mobile legends website allows users to explore statistics of mobile legends and find necessary information 
+                        to improve their overall game knowledge and game play.
+                    </p>
+                    <a href = "#"><i class = "fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class = "work">
+                <img src = "img/racket-finder.png" width = "600" height = "450">
+                <div class = "layer">
+                    <h3>Racket finder website Website</h3>
+                    <p>This racket-finder website enables users to find 
+                        the most suitable racket for them based on their taste preference and play style. 
+                    </p>
+                    <a href = "#"><i class = "fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+        
+           
+        </div>
+
+    
+        <a href = "#" class="btn">See more </a>
+    </div>
+</div>
+
+<!-- contact -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class = "fas fa-paper-plane"></i>brad.hu.2006@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>705-905-3135</p>
+            </div>
+
+            <div class="contact-right">
+                <form>
+                    <input type = "text" name = "Name" placeholder="Your Name" required>
+                    <input type = "email" name= "email" placeholder="Your Email" required>
+                    <textarea name = "Message" rows = "6" placeholder="Your Message"></textarea>
+                    <button type = "submit" class = "btn btn2">Submit</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for (tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+
+    }
+
+
+</script>
+
+
+
+
+</body>
+</html>
